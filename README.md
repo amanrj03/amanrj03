@@ -226,11 +226,7 @@ Published in Life Cycle Reliability and Safety Engineering — Springer Nature, 
   />
 </div>
 
-### <samp>🏆 GitHub Achievements</samp>
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=amanrj03&theme=dracula&column=6&margin-w=8&margin-h=8&no-bg=true&no-frame=true" alt="GitHub Trophies" />
-</div>
 
 <!-- ==================== CONTRIBUTION GRAPH ==================== -->
 
