@@ -204,14 +204,26 @@ Published in Life Cycle Reliability and Safety Engineering — Springer Nature, 
 ## <samp>📊 GitHub Analytics</samp>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amanrj03&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanrj03&layout=compact&theme=dracula&hide_border=true" height="165" alt="Top Languages" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=amanrj03&show_icons=true&theme=dracula&hide_border=true"
+    width="49%"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanrj03&layout=compact&theme=dracula&hide_border=true"
+    width="40%"
+    alt="Top Languages"
+  />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=amanrj03&theme=dracula&hide_border=true" alt="GitHub Streak" />
+  <img
+    src="https://streak-stats.demolab.com?user=amanrj03&theme=dracula&hide_border=true"
+    width="65%"
+    alt="GitHub Streak"
+  />
 </div>
 
 ### <samp>🏆 GitHub Achievements</samp>
