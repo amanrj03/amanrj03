@@ -8,7 +8,7 @@
         &nbsp;<samp>Aman Ranjan</samp>
       </h1>
       <a href="https://git.io/typing-svg">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=25&duration=3500&pause=1000&color=2487F7&width=460&lines=Full+Stack+Software+Developer;Backend+Engineering+Enthusiast;Building+Scalable+Applications;Exploring+System+Design+%26+DevOps" alt="Typing SVG" />
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=25&duration=3500&pause=1000&color=2487F7&width=460&lines=Full+Stack+Software+Developer;Backend+Developer;Building+Scalable+Applications" alt="Typing SVG" />
       </a>
       <br>
       <samp>
